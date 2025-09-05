@@ -1,0 +1,154 @@
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom-style:solid;
+    border-bottom-color: rgb(192, 192, 192);
+    border-bottom-width: 1px;
+    z-index: 100;
+}
+.left-section{
+   align-items: center;
+   display: flex;
+}
+.hamburger-menu{
+    height: 20px;
+    margin-left: 24px;
+    margin-right: 24px;
+
+
+}
+.youtube-logo{
+    height: 20px;
+}
+.middle-section{
+    flex : 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 700px;
+    display: flex;
+    align-items: center;
+}
+.search-bar{
+    flex: 1;
+    height: 34px;
+    padding-left: 10px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    font-size: 16px;
+    box-shadow: inset 1px 2px 3px
+    rgba(0, 0, 0, 0.05);
+    width: 0;
+}
+.search-bar::placeholder{
+    font-family: roboto,arial ;
+    font-size: 16px;
+}
+.voice-search-button{
+    height: 38.5px;
+    width: 40px;
+    background-color:  rgb(248, 248, 248);
+    border: none;
+    margin-top: 1px;    
+    margin-left:10px;
+    border-radius: 50%;
+    
+}
+.voice-search-icon{
+    height: 24px;
+    margin-top: 4px;
+}
+.search-button{
+    height: 38.5px;
+    width: 60px;
+    background-color:  rgb(240, 240, 240);
+    border-style: solid;
+    border-radius: 1px;
+    margin-left: -1px;
+    border-color: rgb(192,192,192);
+    margin-top: 1px;
+   
+}
+.search-button,
+.voice-search-button,
+.upload-icon-container{
+     position: relative;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.search-button .tooltip,
+.voice-search-button .tooltip,
+.upload-icon-container .tooltip{
+    position:absolute;
+    background-color: grey;
+    color: white;
+    padding-top:  4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+    font-family: roboto,arial;
+}
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.upload-icon-container:hover .tooltip{
+    opacity: 1;
+}
+.search-icon{
+    height: 25px;
+    margin-top: 4px;
+}
+.right-section{
+   width: 180px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin-right: 20px;
+   flex-shrink: 0;
+}
+.upload-icon{
+    height: 24px;
+}
+.youtube-icon{
+    height: 24px; 
+}
+.notifications-icon{
+    height: 24px;
+}
+.notifications-container{
+    position: relative;
+}
+.notification-count{
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    color: white;
+    background-color: red;
+    font-family: roboto,arial;
+    font-size: 10px;
+    padding: 2px;
+    border-radius: 60%;
+
+}
+.my-channel-icon{
+    height: 24px;
+    border-radius: 50%;
+}
+
+
+
+
